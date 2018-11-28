@@ -2,6 +2,10 @@
 
 * Specification: https://www.w3.org/TR/vocab-dcat/
 
+### Dublin Core
+
+* http://dublincore.org/documents/dcmi-terms/
+
 ### Jena
 
 * Java: https://github.com/apache/jena/tree/master/jena-core/src/main/java/org/apache/jena/vocabulary
