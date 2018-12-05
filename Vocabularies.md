@@ -11,6 +11,11 @@
 * https://www.w3.org/2009/08/skos-reference/skos.html
 * dcat:Dataset -dcat:theme-> skos:Concept
 
+### FOAF - Friend of a Friend
+
+* dcat:Dataset -dct:publisher-> foaf:Agent
+* http://xmlns.com/foaf/spec/
+
 ### Jena
 
 * Java: https://github.com/apache/jena/tree/master/jena-core/src/main/java/org/apache/jena/vocabulary
