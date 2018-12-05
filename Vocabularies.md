@@ -6,6 +6,11 @@
 
 * http://dublincore.org/documents/dcmi-terms/
 
+### SKOS Simple Knowledge Organization System Namespace Document
+
+* https://www.w3.org/2009/08/skos-reference/skos.html
+* dcat:Dataset -dcat:theme-> skos:Concept
+
 ### Jena
 
 * Java: https://github.com/apache/jena/tree/master/jena-core/src/main/java/org/apache/jena/vocabulary
