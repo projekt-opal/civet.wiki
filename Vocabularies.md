@@ -10,15 +10,19 @@
 
 * http://dublincore.org/documents/dcmi-terms/
 
-### SKOS Simple Knowledge Organization System Namespace Document
-
-* https://www.w3.org/2009/08/skos-reference/skos.html
-* dcat:Dataset -dcat:theme-> skos:Concept
-
 ### FOAF - Friend of a Friend
 
 * dcat:Dataset -dct:publisher-> foaf:Agent
 * http://xmlns.com/foaf/spec/
+
+### Quality assessment for Linked Data (LDQD)
+
+* https://www.w3.org/2016/05/ldqd
+
+### SKOS Simple Knowledge Organization System Namespace Document
+
+* https://www.w3.org/2009/08/skos-reference/skos.html
+* dcat:Dataset -dcat:theme-> skos:Concept
 
 ### Jena
 
