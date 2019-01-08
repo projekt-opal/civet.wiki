@@ -2,6 +2,10 @@
 
 * Specification: https://www.w3.org/TR/vocab-dcat/
 
+### Data Quality Vocabulary (DQV)
+
+* Specification: https://www.w3.org/TR/vocab-dqv/
+
 ### Dublin Core
 
 * http://dublincore.org/documents/dcmi-terms/
